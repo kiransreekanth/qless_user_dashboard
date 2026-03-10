@@ -1,0 +1,59 @@
+/* Layout Grid */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 260px;
+  background-color: #1a2035; /* Dark theme for sidebar */
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item {
+  padding: 15px 20px;
+  color: #aeb9cc;
+  text-decoration: none;
+  display: block;
+}
+
+.nav-item.active {
+  background-color: #252d47;
+  color: #fff;
+  border-left: 4px solid #3498db;
+}
+
+/* Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.stat-card.red { border-top: 4px solid #e74c3c; }
+.stat-card.green { border-top: 4px solid #2ecc71; }
+.stat-card.blue { border-top: 4px solid #3498db; }
+
+.value {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
